@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset='utf-8' />
+        <meta name='viewport' content='width=device-width,initial-scale=1' />
+        <title>Swagstakes - Admin - Secret Santa</title>
+    
+        <script id='_styles' type='application/json'>
+            [
+              "/secret_santa/stylesheets/pages/admin/main.css",
+              "/secret_santa/stylesheets/pages/home/main.css"
+            ]
+        </script>
+    
+        <!-- -+-+-+- GLOBAL FRAMEWORK -+-+-+- -->
+        <script src='/secret_santa/scripts/framework.js'></script>
+    
+        <!-- -+-+-+- GLOBAL FASTFLAGS -+-+-+- -->
+        <script src='/secret_santa/scripts/fastflags.js'></script>
+    
+        <!-- -+-+-+- CORE MODULES -+-+-+- -->
+        <script src='/secret_santa/scripts/framework/core/fetch.js'></script>
+        <script src='/secret_santa/scripts/framework/core/stylesheets.js'></script>
+    
+    </head>
+
+    <body>
+        <div class='background'></div>
+        <div class='_content'>
+            <p class='_directions'>Please enter your <b>Administrator Cridentials.</b><br>Total Plays: <span class='plays'>fetching...</span></p>
+    
+            <div id='_contentNameContainer'>
+                <div class='_contentNameContainerRow'>
+                    <input
+                        id='input_lastInitial'
+                        type='password'
+                        placeholder='Administrator Key'
+                        autocomplete='current-password'
+                    >
+                    <button id='_verifyCridentialsButton'>Verify</button>
+                </div>
+            </div>
+        </div>
+    
+        <p class='_footerNotice'>
+            © 2026 Swagstakes — All Rights Reserved · <a href='/secret_santa/directory/privacy/'>Privacy Policy</a> · <a
+                href='/secret_santa/directory/tos/'>Terms</a>
+        </p>
+
+        <script src='/secret_santa/scripts/pages/admin/main.js'></script>
+    </body>
+</html>

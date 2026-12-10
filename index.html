@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang='en'>
+
+<head>
+    <meta charset='utf-8' />
+    <meta name='viewport' content='width=device-width,initial-scale=1' />
+    <title>Swagstakes - Drawing - Secret Santa</title>
+
+    <script id='_styles' type='application/json'>
+        [
+          "/secret_santa/stylesheets/pages/home/main.css",
+          "/secret_santa/stylesheets/pages/home/animations.css"
+        ]
+    </script>
+
+    <!-- -+-+-+- GLOBAL FRAMEWORK -+-+-+- -->
+    <script src='/secret_santa/scripts/framework.js'></script>
+
+    <!-- -+-+-+- GLOBAL FASTFLAGS -+-+-+- -->
+    <script src='/secret_santa/scripts/fastflags.js'></script>
+
+    <!-- -+-+-+- CORE MODULES -+-+-+- -->
+    <script src='/secret_santa/scripts/framework/core/fetch.js'></script>
+    <script src='/secret_santa/scripts/framework/core/stylesheets.js'></script>
+</head>
+
+<body>
+    <div class='background'></div>
+    <img class='logo' src='/secret_santa/media/logo/logo.png'>
+    <div class='_content'>
+        <p class='_directions'>Enter your <b>First Name</b> + <b>Last Name (e.g. "Alex Diego"), then press Go!</b><br>If you already turned in your paper, your list will already be loaded.</p>
+
+        <div id='_contentNameContainer'>
+            <div class='_contentNameContainerRow'>
+                <input id='input_firstName' type='text' placeholder='First Name' maxlength='20'>
+                <input id='input_lastInitial' type='text' placeholder='Last Initial' maxlength='1'>
+                <button id='_playButton'>Go!</button>
+            </div>
+        </div>
+
+        <div id='_contentGameContainer' class='_contentGameContainer'>
+            <div class='_contentGameContainerWrapper' id='_contentGameContainerWrapper'>
+            </div>
+        </div>
+
+        <div class='_contentResult' id='_contentResult'>Double check you spelt your name properly before clicking go!</div>
+
+        <div class='_textSmall'>
+            <a href='/secret_santa/directory/tos/'>View Full Terms of Service</a> · <a href='/secret_santa/directory/privacy/'>Privacy
+                Policy</a>
+        </div>
+    </div>
+
+    <p class='_footerNotice'>
+        © 2026 Swagstakes — All Rights Reserved · <a href='/secret_santa/directory/privacy/'>Privacy Policy</a> · <a
+            href='/secret_santa/directory/tos/'>Terms</a>
+    </p>
+
+    <script src='/secret_santa/scripts/pages/home/main.js'></script>
+</body>
+
+</html>

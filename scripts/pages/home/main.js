@@ -191,7 +191,7 @@ function showNameForm() {
 
     Elements.Directions.innerHTML =
         'Enter your <b>First Name</b> + <b>Full Last Name</b>, then press Go!<br>' +
-        'If you already turned in your paper, your data will already be loaded.';
+        'If you already turned in your paper, your list will already be loaded.';
 
     Elements.FirstName.focus();
 }
@@ -243,8 +243,9 @@ function showRegistrationForm(FirstName, LastName) {
             <h2>Secret Santa Wishlist</h2>
 
             <p class="secretSantaDescription">
-                Enter three things you would enjoy receiving.
+                Enter three things you would like to receive.
                 These will be shared with the person who draws your name.
+                This does not guarantee you will get these items.
             </p>
 
             <div class="secretSantaInputGroup">
@@ -287,7 +288,7 @@ function showRegistrationForm(FirstName, LastName) {
         </div>
     `;
 
-    setResult('Double-check your wishes before submitting.');
+    setResult('Double-check your wishes before submitting!');
 
     document
         .getElementById('_submitRegistrationButton')
@@ -307,8 +308,6 @@ function showRegisteredParticipant(FirstName, LastName, Response) {
 
     const Assigned = Response.assigned && Response.randomPerson;
 
-    // Before assignments, show the participant's own wishlist.
-    // After assignments, show the recipient's wishlist.
     const Wants = Assigned
         ? (Response.assignedWants || {})
         : (Response.wants || {});
@@ -437,7 +436,6 @@ async function submitRegistration(FirstName, LastName) {
 
         savePlayer(Player);
 
-        // Display registration confirmation, wishlist, and assignment status.
         showRegisteredParticipant(FirstName, LastName, {
             registered: true,
             wants: {
@@ -519,7 +517,6 @@ async function checkPlayer() {
             throw new Error(Response?.message || 'Something went wrong while checking your name.');
         }
 
-        // The name is not in the existing roster.
         if (!Response.registered) {
             setLoading(false);
 
@@ -535,10 +532,6 @@ async function checkPlayer() {
         };
 
         savePlayer(Player);
-
-        // An assignment is available.
-        // Show the participant's registration and wishlist.
-        // Their assignment will appear here when available.
 
         console.log('Registered:', Response.registered);
         console.log('Wants:', Response.wants);
@@ -582,15 +575,12 @@ function animateBackground() {
 function initialize() {
     CurrentDeviceId = getDeviceId();
 
-    // The existing HTML uses "Last Initial". This changes it
-    // into a full last-name field without requiring HTML edits.
     Elements.LastName.id = 'input_lastName';
     Elements.LastName.placeholder = 'Full Last Name';
     Elements.LastName.maxLength = 40;
     Elements.LastName.removeAttribute('maxlength');
     Elements.LastName.style.width = 'auto';
 
-    // Automatically capitalize names as they're entered.
     [Elements.FirstName, Elements.LastName].forEach(Input => {
         Input.addEventListener('input', () => {
             const Start = Input.selectionStart;
@@ -601,7 +591,6 @@ function initialize() {
             if (Input.value !== Formatted) {
                 Input.value = Formatted;
 
-                // Preserve cursor position.
                 Input.setSelectionRange(Start, End);
             }
         });
@@ -621,16 +610,12 @@ function initialize() {
 
     Elements.PlayButton.addEventListener('click', checkPlayer);
 
-    // Hide the game area until it is needed.
     Elements.GameContainer.style.display = 'none';
 
-    // Restore the original page state.
     showNameForm();
 
     animateBackground();
 
-    // Preserve the player's saved information locally.
-    // The server still verifies their identity and assignment.
     const SavedPlayer = getSavedPlayer();
 
     if (SavedPlayer) {
@@ -638,10 +623,6 @@ function initialize() {
         Elements.LastName.value = SavedPlayer.lastName || '';
     }
 }
-
-// ============================================================
-// SECRET SANTA FORM STYLES
-// ============================================================
 
 // ============================================================
 // SECRET SANTA DYNAMIC STYLES

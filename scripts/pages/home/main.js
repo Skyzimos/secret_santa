@@ -33,7 +33,7 @@
 // CONFIGURATION
 // ============================================================
 
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx3_5M4Gvl5VxfOFoiUYTx-f2ueDNSoqGWJ5Aa_Z-nsILXXFSYU5ciZEIpnDsWh-loy/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzxfPGA6oDYInX_z06Vizpu5a-PbQuTBuPJCOJyfdR8b46wlO5jtxhP91u15TmjluC8/exec';
 
 const LOCAL_STORAGE_KEY = 'swag-ss-player';
 const DEVICE_ID_KEY = 'swag-cv-device_id';

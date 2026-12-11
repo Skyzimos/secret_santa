@@ -41,7 +41,7 @@ const Fetch = Framework.get('Fetch');
 
 // Use the SAME deployment URL as your participant backend.
 
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx3_5M4Gvl5VxfOFoiUYTx-f2ueDNSoqGWJ5Aa_Z-nsILXXFSYU5ciZEIpnDsWh-loy/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzxfPGA6oDYInX_z06Vizpu5a-PbQuTBuPJCOJyfdR8b46wlO5jtxhP91u15TmjluC8/exec';
 
 // ============================================================
 

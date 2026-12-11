@@ -332,3 +332,15 @@ a {
     text-decoration: underline;
     color: #000;
 }
+
+@media (min-width: 750px) {
+    .logo {
+        width: 40%;
+    
+        filter: saturate(110%) brightness(125%);
+        animation: logo-float infinite 1.5s ease-in-out;
+    
+        pointer-events: none;
+        z-index: 10000;
+    }
+}

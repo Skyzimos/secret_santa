@@ -173,7 +173,7 @@ function showAdminDashboard() {
 
     Elements.Directions.innerHTML =
 
-        '<b>Secret Santa Administration</b><br>' +
+        '<b>Swagstakes - Administration</b><br>' +
 
         'Administrator access granted.';
 
@@ -185,16 +185,17 @@ function showAdminDashboard() {
 
             <p>
 
-                Manage your Secret Santa event.
+                Manage Event: "Secret Santa"
 
             </p>
+            
+            <br>
 
             <div class="adminAction">
 
                 <h3>Assignment Generator</h3>
 
                 <p>
-
                     Randomly assign every registered participant
 
                     another participant.

@@ -190,7 +190,7 @@ function showNameForm() {
     Elements.GameContainer.style.display = 'none';
 
     Elements.Directions.innerHTML =
-        'Enter your <b>First Name</b> + <b>Full Last Name</b>, then press Go!<br>' +
+        'Enter your <b>First Name</b> + <b>Last Name</b>, then press Go!<br>' +
         'If you already turned in your paper, your list will already be loaded.';
 
     Elements.FirstName.focus();
@@ -501,7 +501,7 @@ async function checkPlayer() {
     }
 
     if (/\s/.test(FirstName) || /\s/.test(LastName)) {
-        setResult('Please enter your first name and full last name separately.', 'error');
+        setResult('Please enter your first name and last name separately.', 'error');
         return;
     }
 
@@ -576,7 +576,7 @@ function initialize() {
     CurrentDeviceId = getDeviceId();
 
     Elements.LastName.id = 'input_lastName';
-    Elements.LastName.placeholder = 'Full Last Name';
+    Elements.LastName.placeholder = 'Last Name';
     Elements.LastName.maxLength = 40;
     Elements.LastName.removeAttribute('maxlength');
     Elements.LastName.style.width = 'auto';

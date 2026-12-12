@@ -337,7 +337,11 @@ function showRegisteredParticipant(FirstName, LastName, Response) {
                         Keep it a secret! Don't tell anyone who you got.
                         <br>
                         <br>
-                        $15 max budget. Bring your gift with the <span style="text-decoration: underline;">recipients</span> name clearly labled on it
+                        Rules & Guidelines:
+                        <br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;- $15 max budget!
+                        <br>
+                        &nbsp;&nbsp;&nbsp;&nbsp;- Bring your gift with the <span style="text-decoration: underline;">recipients</span> name clearly labled on it
                         by Tuesday, December 22nd!
                     </p>
                 `
